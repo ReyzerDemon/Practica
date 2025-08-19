@@ -12,3 +12,4 @@ time.sleep(3)  # Ждем 3 секунды
 for i in range(100):
     high_priority.delay(i+1)
     print(f"Sent HIGH priority task {i+1}")
+#dasda
